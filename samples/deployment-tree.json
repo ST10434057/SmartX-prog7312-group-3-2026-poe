@@ -1,0 +1,22 @@
+{
+  "name": "Facility A",
+  "nodeType": "Facility",
+  "isConfigured": true,
+  "children": [
+    {
+      "name": "Zone 1",
+      "nodeType": "Zone",
+      "isConfigured": true,
+      "children": [
+        {
+          "name": "Sub-Zone B",
+          "nodeType": "SubZone",
+          "isConfigured": true,
+          "children": [
+            { "name": "ESP32-01", "nodeType": "Sensor", "isConfigured": true, "children": [] }
+          ]
+        }
+      ]
+    }
+  ]
+}

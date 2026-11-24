@@ -1,0 +1,29 @@
+name: Smart-X complete PoE Parts 1 + 2 + 3 CI
+on:
+  push:
+  pull_request:
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: src/SmartX.Client/package-lock.json
+      - name: Restore complete PoE solution
+        run: dotnet restore SmartX.sln
+      - name: Build complete .NET 10 solution with Parts 1 + 2 + 3
+        run: dotnet build SmartX.sln -c Release --no-restore
+      - name: Run full xUnit suite including Part 3 graphs and AVL
+        run: dotnet test tests/SmartX.Api.Tests/SmartX.Api.Tests.csproj -c Release --no-build
+      - name: Install React dependencies
+        run: npm ci
+        working-directory: src/SmartX.Client
+      - name: Type-check and production build
+        run: npm run build
+        working-directory: src/SmartX.Client

@@ -1,0 +1,7 @@
+{
+  "firmware": "esp32-smartx-1.0.0",
+  "samplingIntervalMs": 1000,
+  "telemetry": ["soil_moisture", "temperature"],
+  "meshEnabled": true,
+  "notes": "Sample configuration attachment for Part 1 demonstration."
+}

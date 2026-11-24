@@ -1,0 +1,19 @@
+**/bin/
+**/obj/
+**/node_modules/
+**/dist/
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+src/SmartX.Api/App_Data/
+.env
+.DS_Store
+
+# Integrated Part 2 tests, secrets and local telemetry
+**/App_Data/
+**/Data/Uploads/
+**/*.tsbuildinfo
+**/node_modules/
+**/dist/

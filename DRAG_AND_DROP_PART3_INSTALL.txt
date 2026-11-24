@@ -1,0 +1,50 @@
+SMART-X PART 3 - DRAG-AND-DROP UPGRADE
+====================================
+
+This overlay updates your exact uploaded `SmartX_Integrated_Part2` project.
+It is NOT a new unrelated project. Existing sensor registration, uploaded
+attachments, saved local encryption keys, original parts 1+2 code, and
+non-changed files are left in place.
+
+WINDOWS EXPLORER INSTALLATION
+-----------------------------
+1. Close the Smart-X API and React development servers.
+2. Make a backup copy of your current `SmartX_Integrated_Part2` folder.
+3. Locate the FOLDER THAT CONTAINS your existing `SmartX_Integrated_Part2`
+   (not the project folder itself). This is its parent folder.
+4. Extract `SmartX_Part3_DRAG_AND_DROP_Update.zip` into that PARENT folder.
+5. Windows prompts to merge `SmartX_Integrated_Part2` and replace same-named
+   existing files. Click to MERGE folders and REPLACE existing files.
+6. Your existing folder is now upgraded to Part 3. DO NOT delete it or
+   replace it with an empty folder.
+7. Double-click `VERIFY_SMARTX_WINDOWS.bat` in the project root to
+   run .NET restore/build/tests and frontend npm ci/build.
+8. Double-click `START_SMARTX_WINDOWS.bat` to launch the API and web app.
+9. Browse http://localhost:5173 and select `03 · Mesh topology & routing`.
+10. With the API running, from a PowerShell in the project root run:
+    powershell -ExecutionPolicy Bypass -File scripts/smoke_mesh.ps1
+
+Included Part 3 capabilities: weighted IoT mesh graph, BFS/DFS, Prim MST,
+Kruskal MST comparison, Dijkstra routing, node failure simulation,
+editable wireless links, and custom self-balancing timestamp AVL history.
+
+WHAT THE ZIP DOES NOT INCLUDE
+-----------------------------
+node_modules, bin, obj, App_Data, locally saved encryption keys, and
+existing sensor attachments. These belong to your environment and are
+not changed by this overlay. Do not copy old build caches into GitHub.
+
+WORD REPORT
+-----------
+The final editable report is at:
+  docs/SmartX_Part3_Completion_Report.docx
+It contains no bibliography/references section or in-text citations.
+The same file is also supplied separately for convenience.
+
+VERIFICATION STATUS
+-------------------
+TypeScript typechecking was completed successfully. Full .NET 10 build,
+xUnit, Vite production build, and runtime browser checks are NOT verified
+in this environment. The Windows scripts are included to run them locally.
+An actual GitHub history, real lecturer feedback and your own video
+cannot be manufactured from source files.

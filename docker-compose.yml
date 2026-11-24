@@ -1,0 +1,28 @@
+services:
+  api:
+    build:
+      context: ./src/SmartX.Api
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      SmartX__Stage: 10
+      SmartX__SimulationApiUrl: http://127.0.0.1:8080
+      SmartX__SimulationEnabled: "true"
+      AllowedOrigins__0: http://localhost:8080
+      SMARTX_FILE_KEY_BASE64: ${SMARTX_FILE_KEY_BASE64}
+    ports:
+      - "5088:8080"
+    volumes:
+      - smartx-data:/app/App_Data
+
+  client:
+    build:
+      context: ./src/SmartX.Client
+      args:
+        VITE_API_BASE_URL: http://localhost:5088
+    depends_on:
+      - api
+    ports:
+      - "8080:80"
+
+volumes:
+  smartx-data:

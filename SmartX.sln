@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartX.Api", "src\SmartX.Api\SmartX.Api.csproj", "{31915B80-41A4-4F23-9B42-CF823CF7B521}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartX.Api.Tests", "tests\SmartX.Api.Tests\SmartX.Api.Tests.csproj", "{48A3AB7B-53B2-493B-93C8-21A9B849D4CA}"
+EndProject
+Global
+    GlobalSection(SolutionConfigurationPlatforms) = preSolution
+        Debug|Any CPU = Debug|Any CPU
+        Release|Any CPU = Release|Any CPU
+    EndGlobalSection
+    GlobalSection(ProjectConfigurationPlatforms) = postSolution
+        {31915B80-41A4-4F23-9B42-CF823CF7B521}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {31915B80-41A4-4F23-9B42-CF823CF7B521}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {31915B80-41A4-4F23-9B42-CF823CF7B521}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {31915B80-41A4-4F23-9B42-CF823CF7B521}.Release|Any CPU.Build.0 = Release|Any CPU
+        {48A3AB7B-53B2-493B-93C8-21A9B849D4CA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {48A3AB7B-53B2-493B-93C8-21A9B849D4CA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {48A3AB7B-53B2-493B-93C8-21A9B849D4CA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {48A3AB7B-53B2-493B-93C8-21A9B849D4CA}.Release|Any CPU.Build.0 = Release|Any CPU
+    EndGlobalSection
+EndGlobal

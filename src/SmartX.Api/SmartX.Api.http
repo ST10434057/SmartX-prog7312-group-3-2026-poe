@@ -1,0 +1,14 @@
+@host = http://localhost:5088
+
+GET {{host}}/api/health
+
+### Register a sensor
+POST {{host}}/api/sensors
+Content-Type: application/json
+
+{
+  "uniqueIdentifier": "AA:BB:CC:DD:EE:01",
+  "displayName": "Hydroponics Node A",
+  "location": "Facility A / Zone 1 / Sub-Zone B",
+  "category": 1
+}
