@@ -1,7 +1,34 @@
-# Smart-X IoT Data Ingestion and Validation Gateway
+# Smart-X IoT Operations Lab
 
-> **CURRENT VERSION: Integrated Part 1 + Part 2, v3 Operations Lab (October 2026).** The historical section below documents the original Part 1 delivery. Both Pillar 1 and Pillar 2 are now active; Pillar 3 remains disabled until the final PoE. New in v3: unique incident lifecycle audit, simulation toolkit, CSV telemetry export, event-time correctness and added tests. See [`docs/PART2_V3_UPDATE_AND_DEMO.md`](docs/PART2_V3_UPDATE_AND_DEMO.md) for installation, testing and a concise demo script.
+Smart-X combines an ASP.NET Core API with a React dashboard for monitoring simulated IoT devices. The lab follows a sensor reading from ingestion through validation, command processing and network topology analysis.
 
+| Module | What it demonstrates |
+| --- | --- |
+| Sensor ingestion | Typed telemetry, validation, anomaly detection and live updates over SignalR |
+| Command stream | FIFO and priority queues, command undo and per-device event history |
+| Network topology | BFS and DFS reachability, Dijkstra shortest paths, Prim and Kruskal spanning trees, and time-window queries over an AVL index |
+
+## Run the integrated application
+
+Use the .NET 10 SDK and Node.js 22. Start the API from the repository root.
+
+```bash
+dotnet run --project src/SmartX.Api -- --urls http://localhost:5088
+```
+
+In a second terminal, start the frontend.
+
+```bash
+cd src/SmartX.Client
+npm ci
+npm run dev
+```
+
+Open [the dashboard](http://localhost:5173). Register a sensor or use the built-in simulation, then follow its telemetry, command history and network route. From the repository root, run `dotnet test SmartX.sln -c Release` to exercise the .NET test suite.
+
+[Architecture](docs/ARCHITECTURE.md) · [Part 3 engineering notes](docs/PART3_ENGINEERING_NOTES.md) · [Demo walkthrough](docs/PART3_DEMO_SCRIPT.md) · [CI workflow](.github/workflows/build.yml)
+
+## Development and assessment notes
 
 ## PROG7312 / AAPD7112 — Part 1
 
